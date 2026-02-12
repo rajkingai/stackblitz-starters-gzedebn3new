@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  @keyframes hero-zoom-out {
+    from {
+      transform: scale(1.1);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes hero-zoom-out-extended {
+    from {
+      transform: scale(1.4) translateY(-15%);
+    }
+    to {
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  .hero-zoom-animation {
+    animation: hero-zoom-out 4s ease-out forwards;
+  }
+
+  .hero-zoom-animation-extended {
+    animation: hero-zoom-out-extended 5s ease-out forwards;
+  }
+}
